@@ -15,7 +15,7 @@
 登录后，浏览器地址栏输入<https://weibo.cn>,搜索微博用户，获取相应id  
 ![获取用户id](https://github.com/AnRanbel/Python/blob/master/PythonCrawler/weibospider/wiki_img/2.png)  
 地址栏u/后面的那串数字就是user_id,复制粘贴到user_id变量中  
-3. 程序中可能会出现的问题  
+3. 程序运行中可能会出现的问题  
 * 报错requests.exceptions.SSLError: HTTPSConnectionPool(host='weibo.cn', port=443): Max retries exceeded with url: /1192329893/info (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:833)'),))  
 通常只需要隔一会儿再重新启动程序即可
 * 微博拒绝访问和网页获取失败  
