@@ -7,6 +7,8 @@
 ![](https://github.com/AnRanbel/Python/blob/master/PythonCrawler/weibospider/wiki_img/10.png)  
 ![](https://github.com/AnRanbel/Python/blob/master/PythonCrawler/weibospider/wiki_img/11.png)  
 #### 使用说明
+**因为要使用selenium,所有需先安装库selenium以及下载对应版本的Chrome Webdriver或者Firefox Webdriver(自行百度).可根据自己的情况选择使用Chrome或Firefox,以及有头模式或无头模式,见代码272行:**  
+![](https://github.com/AnRanbel/Python/blob/master/PythonCrawler/weibospider/wiki_img/12.png)  
 1. 获取微博登录cookies  
 浏览器地址栏输入<https://passport.weibo.cn/signin/login>,打开浏览器开发者工具(Chrome快捷键F12),切换到Network,勾选Preserve log,点击登录按钮,获取cookies,用于模拟登录  
 ![获取登录cookies](https://github.com/AnRanbel/Python/blob/master/PythonCrawler/weibospider/wiki_img/1.png)  
@@ -24,7 +26,7 @@
 (1)**get_weibo_info()获取微博数太多,微博可能会拒绝访问**  
 只需要等几分钟,重新运行程序  
 注意:如果不想再从第一条微博开始抓取,想接着上次继续抓取,可以对代码做如下修改:  
-将代码522行的"wb"改为"ab"  
+将代码500行的"wb"改为"ab"  
 ![](https://github.com/AnRanbel/Python/blob/master/PythonCrawler/weibospider/wiki_img/4.png)  
 打开存放微博内容的文本(your_user_id.txt),查看上次抓取到的最后一条微博的序号x,再将代码486行的"str(i)"改为"str(x+i)"  
 ![](https://github.com/AnRanbel/Python/blob/master/PythonCrawler/weibospider/wiki_img/5.png)  
