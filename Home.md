@@ -1,5 +1,5 @@
 # 抓取微博用户数据(WeiboSpider)
-#### 我是在这位大佬<https://github.com/dataabc/weiboSpider>代码的基础上加了微博数抓取(主要是想用一下selenium试试)和分析数据,当前代码只能抓取原创微博,其实要实现全部微博的获取(转发+原创)也很简单,大家可以自己试试(用手机网页版<https://weibo.cn/>抓取微博,2012年以前的原创微博没有包括在原创模式下,所以变量filter的意义不大)
+#### 我是在这位作者<https://github.com/dataabc/weiboSpider>代码的基础上加了微博数抓取(主要是想用一下selenium试试)和分析数据,当前代码只能抓取原创微博,其实要实现全部微博的获取(转发+原创)也很简单,大家可以自己试试(用手机网页版<https://weibo.cn/>抓取微博,2012年以前的原创微博没有包括在原创模式下,所以变量filter的意义不大)
 ![](https://github.com/AnRanbel/Python/blob/master/PythonCrawler/weibospider/wiki_img/7.png)
 #### 结果展示
 ![](https://github.com/AnRanbel/Python/blob/master/PythonCrawler/weibospider/wiki_img/8.png)  
